@@ -53,21 +53,29 @@
     </td>
     <td width="50%" valign="top">
       <h3 align="center">
-        <img src="./veil-connect-icon.png" width="40" height="40" alt="Veil Connect Icon"/>
+        <img src="https://raw.githubusercontent.com/SamanXdev/Veil-Connect/main/docs/icon-256.png" width="40" height="40" alt="Veil Connect Icon"/>
         <br/>
         Veil Connect
       </h3>
       <p align="center">
-        A mobile app providing Telegram proxy and V2Ray configurations, with built-in ping testing to help users evaluate connection quality.
+        An open-source Android toolkit for discovering, testing, and managing Telegram proxies and V2Ray configurations, with real TCP ping testing.
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Mobile_App-673AB7?style=flat" alt="Mobile App"/>
-        <img src="https://img.shields.io/badge/Telegram_Proxies-26A5E4?style=flat&logo=telegram&logoColor=white" alt="Telegram Proxies"/>
-        <img src="https://img.shields.io/badge/V2Ray_Configs-00897B?style=flat" alt="V2Ray Configs"/>
-        <img src="https://img.shields.io/badge/Ping_Testing-455A64?style=flat" alt="Ping Testing"/>
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white" alt="Kotlin"/>
+        <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"/>
+        <img src="https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white" alt="Android"/>
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Coming_Soon-555555?style=for-the-badge" alt="Coming Soon"/>
+        <img src="https://img.shields.io/github/v/release/SamanXdev/Veil-Connect?color=2ea44f&style=flat&label=release" alt="Latest Release"/>
+        <img src="https://img.shields.io/badge/License-MIT-green?style=flat" alt="MIT License"/>
+      </p>
+      <p align="center">
+        <a href="https://github.com/SamanXdev/Veil-Connect">
+          <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github" alt="View Project"/>
+        </a>
+        <a href="https://github.com/SamanXdev/Veil-Connect/releases/latest">
+          <img src="https://img.shields.io/badge/Download%20APK-2ea44f?style=for-the-badge&logo=android&logoColor=white" alt="Download APK"/>
+        </a>
       </p>
     </td>
   </tr>
