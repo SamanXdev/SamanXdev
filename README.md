@@ -83,12 +83,7 @@
 
 ---
 
-## 📊 GitHub Activity
 
-<p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SamanXdev&theme=github_dark" alt="GitHub Stats"/>
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SamanXdev&theme=github_dark" alt="Most Used Languages"/>
-</p>
 
 ---
 
