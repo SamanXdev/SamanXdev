@@ -84,6 +84,21 @@
 ---
 
 
+<h3 align="center">📊 GitHub Stats</h3>
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=SamanXdev&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="SamanXdev GitHub Stats"
+    height="160"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamanXdev&layout=compact&theme=tokyonight&hide_border=true"
+    alt="SamanXdev Top Languages"
+    height="160"
+  />
+</p>
+
 
 ---
 
